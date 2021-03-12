@@ -12,7 +12,7 @@ This is my first ever Minecraft mod, it has been a wonderful experience so far, 
 
 ### What elements are in Periodic?
 
-1. Uranium (Completed)
+1. Uranium (Tools)
 1. Aluminium (INDEV)
 
 **MORE COMING SOON**
