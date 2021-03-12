@@ -8,7 +8,10 @@
 
 | Armour Piece |Armour Durability | Armour Protection | Enchantability |
 |:-------------|:-----------------|:------------------|:---------------|
-| Helmet |       241 | 2 | 14 |
-| Chestplate |   351 | 7 | " |
-| Leggings |     329 | 5 | " |
-| Boots |        285 | 3 | " |
+| Helmet |       341 | 2 | 12 |
+| Chestplate |   451 | 6 | " |
+| Leggings |     429 | 4 | " |
+| Boots |        385 | 3 | " |
+
+#### Aluminium Ore Generation
+Aluminium Ore can generate from Y level 60 and below, it generates in veins of up to 12 and you can find a maximum of 14 veins per chunk, Aluminium Ore needs to be smelted to acquire the Aluminium Bar
