@@ -4,13 +4,7 @@
 
 ### Uranium Features:
 
-#### Uranium Ingots, Uranium Ore, Uranium Blocks, Uranium Armour and Tools
-| Armour Piece |Armour Durability | Armour Protection | Enchantability |
-|:-------------|:-----------------|:------------------|:---------------|
-| Helmet |       241 | 2 | 14 |
-| Chestplate |   351 | 7 | " |
-| Leggings |     329 | 5 | " |
-| Boots |        285 | 3 | " |
+#### Uranium Ingots, Uranium Ore, Uranium Blocks, Uranium Tools
 
 | Tool | Durability | Mining Level | Enchantability | Damage |
 |:-----|:-----------|:-------------|:---------------|:-------|
