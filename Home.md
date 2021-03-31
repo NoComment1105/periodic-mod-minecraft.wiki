@@ -4,11 +4,11 @@
 
 ### What is the purpose of Periodic?
 
-Periodic is a Minecraft mod designed to add some elements from the periodic table to Minecraft >=1.16.x
+Periodic is a Minecraft mod designed to add some elements from the periodic table to Minecraft >=1.16.2
 
 It has been coded by me, NoComment1105, and had art done for it by ItzChazaa and SerumHydra. As well as a fabulous logo made by GhostxxZ
 
-This is my first ever Minecraft mod, it has been a wonderful experience so far, and I'm sure will continue to be so
+This is my first ever Minecraft mod, it has been an amazing experience.
 
 ### What elements are in Periodic?
 
