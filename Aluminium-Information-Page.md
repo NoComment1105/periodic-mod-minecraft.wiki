@@ -18,3 +18,4 @@
 | Chestplate | 451 | 6 |
 | Leggings | 429 | 4 |
 | Boots | 385 | 3 |
+- Aluminium Armour has an enchantability of 12
