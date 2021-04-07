@@ -1,7 +1,7 @@
 # Uranium Information Page
 ## This page lists all the information on the Uranium Element in Periodic
 ### Uranium Ore
-- Uranium Ore generates anywhere from Y = 36 down to Y = 0 (1.16). You can find Uranium ore in veins of up to 4 and you can find a maximum of 10 veins per chunk.
+- Uranium Ore generates in the overworld anywhere from Y = 36 down to Y = 0 (1.16). You can find Uranium ore in veins of up to 4 and you can find a maximum of 10 veins per chunk.
 - Uranium Ore is also a light source, due to its radioactivity, it gives of a light level of 5.
 - It has a mining level of 2 therefore it can be broken with an Iron Pickaxe or better.
 - When mined it with an un-enchanted pickaxe it drops 1 [Uranium Ingot.](https://github.com/NoComment1105/periodic-mod-fabric/wiki/Uranium-Information-Page/_edit#uranium-ingot) Fortune will increase this, and you can get the ore itself if using silk touch
