@@ -22,3 +22,4 @@
 | Hoe | " | 1 |
 
 - The Uranium Sword give the entity it hits Poison 1 for 70 ticks (3.5 seconds i think)
+- These tools have an enchantability of 15
