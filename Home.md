@@ -22,8 +22,3 @@ This is my first ever Minecraft mod, it has been an amazing experience.
 
 In it's current state, Periodic is compatible with: Minecraft Java Edition 1.16.2-1.16.5
 
-### More about me and my projects
-
-* Website: http://www.nocomment-mc.webador.co.uk
-* GitHub: https://www.github.com/NoComment1105
-* Twitter: https://www.twitter.com/NoComment_MC
